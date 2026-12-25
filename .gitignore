@@ -1,4 +1,5 @@
 /.gsd-keyboard.settings-ported
+/Claude/
 /Code - OSS/
 /Code/
 /Deskflow/
@@ -8,7 +9,9 @@
 /FasterPPlus/
 /FreeFileSync/
 /GIMP/
+/KDE/
 /Kitware/
+/PengVIn/
 /Pinta/
 /Valve Corporation/
 /Vector 35/
@@ -98,13 +101,28 @@ QtProject.conf
 baloo*
 borg*
 dolphinrc
+kaccessrc                                                 
+kactivitymanagerd-statsrc                                 
 kcachegrindrc
+kcminputrc                                                
 kconf_updaterc
 kde*
 kglobalshortcutsrc
 kiorc
+kmixrc                                                    
 knfsshare
+konsolerc
+konsolesshconfig
+ksmserverrc
+ktimezonedrc
+kwinoutputconfig.json
+kwinrc
 pavucontrol.ini
+plasma-localerc
+plasma-org.kde.plasma.desktop-appletsrc
+plasmashellrc
+powermanagementprofilesrc
+systemmonitorrc
 user-dirs.dirs
 xdg-terminals.list
 zoom.conf
