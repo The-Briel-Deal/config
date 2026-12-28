@@ -37,6 +37,7 @@
 /fish/fish_variables
 /fish/functions/get_artifact_dev.fish
 /fish/functions/get_artifact_qa.fish
+/fluxer/
 /freerdp/
 /gamescope/
 /gcloud/
@@ -55,6 +56,7 @@
 /ibus/
 /jellyfin/
 /k9s/
+/kaccessrc
 /kactivitymanagerdrc
 /lan-mouse/
 /libvirt/
@@ -74,7 +76,9 @@
 /obsidian/
 /packer/
 /pika-backup/
+/pipewire/
 /pulse/
+/punktfunk/
 /pypoetry/
 /rclone/
 /remmina/
@@ -91,6 +95,7 @@
 /via-nativia/
 /virt-viewer/
 /vlc/
+/vodka/
 /wayvnc/
 /weechat/
 /wireshark/
@@ -123,6 +128,7 @@ plasma-org.kde.plasma.desktop-appletsrc
 plasmashellrc
 powermanagementprofilesrc
 systemmonitorrc
+plasmanotifyrc
 user-dirs.dirs
 xdg-terminals.list
 zoom.conf
