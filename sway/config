@@ -2,6 +2,7 @@
 set $mod Mod4
 
 exec_always pkill kanshi; exec kanshi
+exec /usr/lib/pam_kwallet_init
 exec lxqt-policykit-agent
 exec swaync
 exec udiskie --tray
